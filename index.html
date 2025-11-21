@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fini - infiniteScroll</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            font-family: "Outfit", sans-serif;
+            background-image: linear-gradient(215deg,rgb(194, 157, 255),rgb(99, 64, 156));
+            min-height:100vh;
+        }
+        .layout{
+            max-width:1500px;
+            margin-inline: auto;
+        }
+        h1{
+            font-size: 3em;
+            color:white;
+            text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.295);
+        }        
+        h3{
+            font-size: 1.8em;
+            text-transform: uppercase;
+        }
+        .container{
+            display:grid;
+            grid-template-columns: repeat(auto-fill,minmax(350px,1fr));
+            gap:20px;
+           
+        }
+        .user-card{
+            padding:1.2em 4em 1.2em 1.2em;
+            margin:1em;
+            /* border:solid 3px; */
+            border-radius: 0 25px 25px 25px;
+            color:black;
+            background-color: rgb(249, 249, 244);
+            box-shadow:4px 4px 10px rgba(0, 0, 0, 0.332);
+            background-repeat: no-repeat;
+            background-position: bottom right;
+
+
+        }
+        .female{
+            background-image:url("img/female.png");
+        }
+        .female a:link,.female a:visited{
+            text-decoration:none;
+            color:rgb(151, 16, 151);
+        }
+        .female a:hover{
+            color:fuchsia;
+        }
+        .female h3{
+            color:rgb(151, 16, 151);
+           
+        }
+        .male{
+            background-image:url("img/male.png");
+        }
+        .male h3{
+            color:rgb(8, 85, 161);
+        }
+        .male a:link,.male a:visited{
+            color:rgb(8, 85, 161);
+            text-decoration:none;
+        }
+        .male a:hover{
+            color:dodgerblue;
+        }
+        .loaderArea{
+            position:fixed;
+            top:50%;
+            left:50%;
+            transform : translate(-50%,-50%);
+            padding:3em;
+            background-color: rgba(255, 255, 255, 0.707);
+            border : solid 2px rgb(161, 205, 41);
+            color:rgb(118, 155, 8);
+            border-radius:2em;
+            backdrop-filter: blur(7px);
+            box-shadow:4px 4px 10px rgba(0, 0, 0, 0.3);
+        }
+       
+        @keyframes fadeOut {
+            0%{
+                opacity:1;
+            }
+            60%{
+                opacity:1;
+            }
+            100%{
+                opacity:0
+            }
+        }
+
+        .loaderArea.fadeOut{
+            animation:fadeOut 2s  forwards;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="layout">Des users, encore des users .... </h1>
+    <div class="container layout">
+        
+
+    </div>
+    <script src="js/main.js"></script>
+    <script>
+        const apiUrl = "https://randomuser.me/api/?nat=fr&results=50";
+       
+
+    </script>
+</body>
+</html>
